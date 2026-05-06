@@ -54,6 +54,8 @@ builder.Services.AddScoped<TenantService>();
 builder.Services.AddScoped(typeof(Repository<>)); // Registers the generic repository
 builder.Services.AddScoped<IAuthService, AuthService>();
 
+builder.Services.AddScoped<IAuthService, AuthService>();
+
 // Register OpenAPI (Swagger) for API documentation
 builder.Services.AddOpenApi();
 
